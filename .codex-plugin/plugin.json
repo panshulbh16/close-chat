@@ -1,0 +1,20 @@
+{
+  "name": "close-chat",
+  "version": "1.0.0",
+  "description": "Check unfinished tasks, local Git changes and related pull requests before closing a coding session.",
+  "author": {
+    "name": "Panshul Bharadwaj"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/panshulbh16/close-chat",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Close Chat",
+    "shortDescription": "Check for unfinished work before closing a coding session",
+    "longDescription": "Check unfinished tasks, local Git changes and related pull requests before closing a coding session. Get a read-only summary of open items and where to resume.",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "Can I close this chat?"
+    ]
+  }
+}
