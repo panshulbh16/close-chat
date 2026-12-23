@@ -1,0 +1,4 @@
+interface:
+  display_name: "Close Chat"
+  short_description: "Check this chat for pending work and pull requests"
+  default_prompt: "Use $close-chat to check whether I can close this conversation."
