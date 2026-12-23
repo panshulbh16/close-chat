@@ -44,3 +44,6 @@ The [skill](SKILL.md) instructs the agent to perform a read-only check. It does 
 To update, run `git pull --ff-only` in the clone, then copy the updated `SKILL.md` and `agents/openai.yaml` into each installation you want to refresh. Back up local edits first. To uninstall, remove only the corresponding `close-chat` folder listed above.
 
 [MIT License](LICENSE)
+## Data handling
+
+The agent may read names, usernames and review comments in visible chat history and GitHub results. For live checks it may send repository names, branch names, commit IDs and pull request identifiers to GitHub through your configured connector or GitHub CLI. Git may contact the configured repository host to compare commits. These services apply their own data policies. The plugin has no publisher-operated backend, analytics or data storage.
